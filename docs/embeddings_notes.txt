@@ -1,0 +1,35 @@
+
+Embeddings are numerical vector representations
+of text, images, or other information.
+
+Text embedding models convert sentences and
+documents into vectors that capture meaning.
+
+Texts with similar semantic meanings usually
+produce similar embedding vectors.
+
+Sentence Transformers is a Python library
+for generating sentence embeddings.
+
+The all-MiniLM-L6-v2 model generates
+384-dimensional embedding vectors.
+
+Cosine similarity compares the direction
+of two vectors using the angle between them.
+
+A cosine similarity score of 1 means
+the vectors point in the same direction.
+
+Semantic search uses embeddings to find
+documents related to a user query.
+
+Semantic search can retrieve related documents
+even when the question and documents
+use different words.
+
+Embeddings are used in recommendation systems,
+document retrieval, clustering, and RAG.
+
+The same embedding model should generally
+be used for indexing documents and queries
+so their vectors are compatible.

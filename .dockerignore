@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.git/
+.env
+chroma_data/
+my_rag_db/
+rag_db/
+.DS_Store

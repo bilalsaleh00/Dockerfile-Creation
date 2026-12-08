@@ -1,0 +1,40 @@
+
+Chunking is the process of dividing long documents
+into smaller pieces before embedding them.
+
+Each piece is called a chunk.
+
+Chunking is important because embedding models
+have limits on input length.
+
+Fixed-size chunking splits text based on
+a configured number of characters or tokens.
+
+For example, a developer might create chunks
+containing 200, 300, or 500 characters.
+
+Chunk overlap repeats some text between
+consecutive chunks to help preserve context.
+
+A chunk size of 300 characters with 50 characters
+of overlap can reduce information loss
+at chunk boundaries.
+
+Paragraph-based chunking splits documents
+using paragraph boundaries.
+
+Sentence-based chunking divides text into
+sentences or groups of sentences.
+
+Small chunks may produce focused search results
+but can lose important surrounding context.
+
+Large chunks preserve more context but may
+include unrelated information.
+
+Chunking strategies affect retrieval quality,
+precision, recall, and prompt context length.
+
+Developers can evaluate chunking strategies
+by running the same search queries
+against differently chunked documents.

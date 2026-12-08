@@ -1,0 +1,37 @@
+
+Streamlit is a Python framework used to build
+interactive web applications.
+
+Streamlit allows developers to create interfaces
+without writing HTML, CSS, or JavaScript.
+
+The st.title() function displays a heading.
+The st.write() function displays text and data.
+The st.text_input() function accepts user input.
+
+Streamlit session state stores data between
+application reruns using st.session_state.
+
+For example, st.session_state can store
+a counter, search query, or chat history.
+
+Streamlit reruns the Python script when
+users interact with application widgets.
+
+The st.sidebar component creates a sidebar
+for filters and application settings.
+
+The st.slider() function allows users
+to select values from a range.
+
+The st.multiselect() function allows users
+to select multiple options.
+
+The st.metric() function displays important
+numbers such as document count.
+
+The st.write_stream() function displays
+streamed content progressively.
+
+Streamlit can be used to create semantic search
+interfaces and RAG chat applications.

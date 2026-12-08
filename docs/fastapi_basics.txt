@@ -1,0 +1,31 @@
+
+FastAPI is a modern Python framework for building
+REST APIs and web services.
+
+FastAPI allows developers to create endpoints
+using HTTP methods such as GET, POST, PUT,
+PATCH, and DELETE.
+
+FastAPI uses Pydantic models to validate
+incoming request data automatically.
+
+Invalid request data typically produces
+a 422 validation error response.
+
+FastAPI supports asynchronous programming
+using async and await.
+
+JWT authentication can be used to protect
+API endpoints from unauthorized access.
+
+An authentication endpoint validates user
+credentials and returns a signed access token.
+
+Protected endpoints check the access token
+before allowing access to resources.
+
+FastAPI generates interactive API documentation
+using Swagger UI at the /docs endpoint.
+
+FastAPI applications can be started using Uvicorn,
+an ASGI web server for Python.

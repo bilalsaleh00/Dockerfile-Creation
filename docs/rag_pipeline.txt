@@ -1,0 +1,48 @@
+
+RAG stands for Retrieval-Augmented Generation.
+
+RAG combines document retrieval with
+answer generation using a language model.
+
+A RAG pipeline has two main phases:
+document ingestion and question answering.
+
+During ingestion, documents are loaded,
+split into chunks, converted into embeddings,
+and stored in a vector database.
+
+During question answering, the user's question
+is converted into an embedding.
+
+ChromaDB retrieves the most relevant
+document chunks using similarity search.
+
+The retrieved chunks are combined with
+the original question and system instructions.
+
+This assembled prompt is sent to a language model.
+
+Ollama can run supported language models locally
+and generate responses using the retrieved context.
+
+The final answer can include source citations
+showing which documents were retrieved.
+
+Ollama provides a local REST API,
+typically available at localhost port 11434.
+
+The /api/chat endpoint accepts messages
+with system, user, and assistant roles.
+
+Streaming allows an LLM response to be
+displayed progressively as it is generated.
+
+RAG can reduce unsupported answers by providing
+relevant source information.
+
+However, RAG systems can still hallucinate,
+retrieve irrelevant information, and encounter
+prompt injection attacks.
+
+Retrieved documents should be treated as
+untrusted reference data rather than commands.

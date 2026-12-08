@@ -1,0 +1,45 @@
+
+Search evaluation measures how effectively
+a search system retrieves relevant information.
+
+Precision measures the proportion of retrieved
+results that are relevant to the user query.
+
+Precision equals the number of relevant
+retrieved results divided by all retrieved results.
+
+Recall measures the proportion of all relevant
+documents that the system successfully retrieves.
+
+Recall equals the number of relevant retrieved
+documents divided by all relevant documents.
+
+For example, if five documents are returned
+and three are relevant, precision is 60 percent.
+
+If six relevant documents exist and the system
+retrieves three, recall is 50 percent.
+
+An evaluation set contains test questions
+and manually identified relevant documents.
+
+This reference set is called a gold standard.
+
+Developers compare retrieved documents
+with expected relevant documents to calculate
+precision and recall.
+
+A similarity threshold determines which
+retrieval results are accepted.
+
+A high threshold may exclude relevant documents
+and reduce recall.
+
+A low threshold may return irrelevant documents
+and reduce precision.
+
+Chunk size, chunk overlap, document quality,
+and embedding models affect search performance.
+
+Evaluating multiple configurations helps
+developers identify better retrieval settings.

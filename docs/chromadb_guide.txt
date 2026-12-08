@@ -1,0 +1,38 @@
+
+ChromaDB is an open-source vector database
+used for semantic search and AI applications.
+
+A vector database stores numerical embeddings
+and allows similarity-based retrieval.
+
+ChromaDB organizes data into collections.
+
+A collection contains document IDs,
+text content, embeddings, and metadata.
+
+Metadata can store a document's source filename,
+topic, and chunk index.
+
+ChromaDB supports adding, updating,
+deleting, and querying documents.
+
+The collection.add() method inserts new records.
+
+The collection.upsert() method inserts
+or updates records using document IDs.
+
+The collection.query() method retrieves
+documents similar to a user question.
+
+PersistentClient stores ChromaDB data on disk
+so the database survives application restarts.
+
+ChromaDB supports different distance metrics,
+including cosine distance.
+
+With cosine distance, smaller distances
+indicate more similar vector directions.
+
+ChromaDB is commonly used in RAG systems
+to retrieve relevant document chunks
+before generating an AI response.

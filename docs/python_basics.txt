@@ -1,0 +1,28 @@
+
+Python is a high-level programming language used
+for web development, automation, data analysis,
+and artificial intelligence.
+
+Python variables store values such as strings,
+integers, floating-point numbers, and booleans.
+
+Python lists store ordered collections of items.
+Dictionaries store data using key-value pairs.
+Tuples are ordered and immutable collections.
+Sets store unique elements.
+
+Functions are created using the def keyword.
+Functions help organize code into reusable blocks.
+
+For loops iterate over sequences such as lists.
+While loops repeat code while a condition is true.
+
+Exception handling uses try and except to
+prevent unexpected errors from crashing programs.
+
+Python supports object-oriented programming
+using classes and objects.
+
+Python libraries such as FastAPI, Streamlit,
+Sentence Transformers, and ChromaDB are useful
+for building AI applications.
